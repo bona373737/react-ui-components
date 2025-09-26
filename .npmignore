@@ -1,0 +1,6 @@
+# Storybook 빌드 결과물 제외
+storybook-static/
+
+# Storybook 설정 파일 및 소스 제외
+.storybook/
+*.stories.*
